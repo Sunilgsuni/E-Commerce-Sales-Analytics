@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy<=1.26
+plotly
+openpyxl
+python-dateutil
